@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-26T00:00:03 IST" name="Suite" finished-at="2025-12-26T00:02:00 IST" duration-ms="117170">
+    <groups>
+    </groups>
+    <test started-at="2025-12-26T00:00:03 IST" name="Test" finished-at="2025-12-26T00:02:00 IST" duration-ms="117170">
+      <class name="frameworkproject.ContactMessageTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.ContactMessageTest@38102d01]" started-at="2025-12-26T00:00:44 IST" name="configBC" finished-at="2025-12-26T00:00:45 IST" duration-ms="1002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.ContactMessageTest@38102d01]" started-at="2025-12-26T00:00:45 IST" name="configBM" finished-at="2025-12-26T00:00:48 IST" duration-ms="2375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyContactMessageTest()[pri:0, instance:frameworkproject.ContactMessageTest@38102d01]" started-at="2025-12-26T00:00:48 IST" name="verifyContactMessageTest" finished-at="2025-12-26T00:00:53 IST" duration-ms="5713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactMessageTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.ContactMessageTest@38102d01]" started-at="2025-12-26T00:00:53 IST" name="configAC" finished-at="2025-12-26T00:00:54 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.ContactMessageTest -->
+      <class name="frameworkproject.DeleteProductFromCartTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.DeleteProductFromCartTest@37883b97]" started-at="2025-12-26T00:00:54 IST" name="configBC" finished-at="2025-12-26T00:00:55 IST" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.DeleteProductFromCartTest@37883b97]" started-at="2025-12-26T00:00:55 IST" name="configBM" finished-at="2025-12-26T00:00:57 IST" duration-ms="2309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="DeleteProductsFromcartTest()[pri:0, instance:frameworkproject.DeleteProductFromCartTest@37883b97]" started-at="2025-12-26T00:00:57 IST" name="DeleteProductsFromcartTest" finished-at="2025-12-26T00:01:16 IST" duration-ms="18733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteProductsFromcartTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.DeleteProductFromCartTest@37883b97]" started-at="2025-12-26T00:01:16 IST" name="configAC" finished-at="2025-12-26T00:01:16 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.DeleteProductFromCartTest -->
+      <class name="frameworkproject.VerifyInvalidPurchasedataTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.VerifyInvalidPurchasedataTest@1dac5ef]" started-at="2025-12-26T00:01:57 IST" name="configBC" finished-at="2025-12-26T00:01:58 IST" duration-ms="993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.VerifyInvalidPurchasedataTest@1dac5ef]" started-at="2025-12-26T00:01:58 IST" name="configBM" finished-at="2025-12-26T00:02:00 IST" duration-ms="2339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyInvalidPurchasedataTest()[pri:0, instance:frameworkproject.VerifyInvalidPurchasedataTest@1dac5ef]" started-at="2025-12-26T00:02:00 IST" name="verifyInvalidPurchasedataTest" finished-at="2025-12-26T00:02:00 IST" duration-ms="51" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.apache.poi.ss.usermodel.Cell.getStringCellValue()" because the return value of "org.apache.poi.ss.usermodel.Row.getCell(int)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.apache.poi.ss.usermodel.Cell.getStringCellValue()" because the return value of "org.apache.poi.ss.usermodel.Row.getCell(int)" is null
+at com.comcast.crm.generic.fileutility.ExcelUtility.getDataFromExcel(ExcelUtility.java:15)
+at frameworkproject.VerifyInvalidPurchasedataTest.verifyInvalidPurchasedataTest(VerifyInvalidPurchasedataTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidPurchasedataTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.VerifyInvalidPurchasedataTest@1dac5ef]" started-at="2025-12-26T00:02:00 IST" name="configAC" finished-at="2025-12-26T00:02:00 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.VerifyInvalidPurchasedataTest -->
+      <class name="frameworkproject.AddProductsTocartTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.AddProductsTocartTest@4c309d4d]" started-at="2025-12-26T00:00:22 IST" name="configBC" finished-at="2025-12-26T00:00:23 IST" duration-ms="914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.AddProductsTocartTest@4c309d4d]" started-at="2025-12-26T00:00:23 IST" name="configBM" finished-at="2025-12-26T00:00:26 IST" duration-ms="2665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="AddProductsToCartTest()[pri:0, instance:frameworkproject.AddProductsTocartTest@4c309d4d]" started-at="2025-12-26T00:00:26 IST" name="AddProductsToCartTest" finished-at="2025-12-26T00:00:44 IST" duration-ms="18334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddProductsToCartTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.AddProductsTocartTest@4c309d4d]" started-at="2025-12-26T00:00:44 IST" name="configAC" finished-at="2025-12-26T00:00:44 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.AddProductsTocartTest -->
+      <class name="frameworkproject.VerifyCartProductDetailsTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.VerifyCartProductDetailsTest@6ab778a]" started-at="2025-12-26T00:01:16 IST" name="configBC" finished-at="2025-12-26T00:01:17 IST" duration-ms="903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.VerifyCartProductDetailsTest@6ab778a]" started-at="2025-12-26T00:01:17 IST" name="configBM" finished-at="2025-12-26T00:01:19 IST" duration-ms="2366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyCartProductDetailsTest()[pri:0, instance:frameworkproject.VerifyCartProductDetailsTest@6ab778a]" started-at="2025-12-26T00:01:19 IST" name="verifyCartProductDetailsTest" finished-at="2025-12-26T00:01:28 IST" duration-ms="9254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartProductDetailsTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.VerifyCartProductDetailsTest@6ab778a]" started-at="2025-12-26T00:01:28 IST" name="configAC" finished-at="2025-12-26T00:01:28 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.VerifyCartProductDetailsTest -->
+      <class name="frameworkproject.PlaceOrderTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.PlaceOrderTest@6aaceffd]" started-at="2025-12-26T00:00:03 IST" name="configBC" finished-at="2025-12-26T00:00:06 IST" duration-ms="2340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.PlaceOrderTest@6aaceffd]" started-at="2025-12-26T00:00:06 IST" name="configBM" finished-at="2025-12-26T00:00:08 IST" duration-ms="2419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyPlaceOrderTest()[pri:0, instance:frameworkproject.PlaceOrderTest@6aaceffd]" started-at="2025-12-26T00:00:08 IST" name="verifyPlaceOrderTest" finished-at="2025-12-26T00:00:22 IST" duration-ms="14000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceOrderTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.PlaceOrderTest@6aaceffd]" started-at="2025-12-26T00:00:22 IST" name="configAC" finished-at="2025-12-26T00:00:22 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.PlaceOrderTest -->
+      <class name="frameworkproject.EndToEndUserActionTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.EndToEndUserActionTest@4e3958e7]" started-at="2025-12-26T00:01:28 IST" name="configBC" finished-at="2025-12-26T00:01:29 IST" duration-ms="980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.EndToEndUserActionTest@4e3958e7]" started-at="2025-12-26T00:01:29 IST" name="configBM" finished-at="2025-12-26T00:01:32 IST" duration-ms="2444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyEndToEndUserAction()[pri:0, instance:frameworkproject.EndToEndUserActionTest@4e3958e7]" started-at="2025-12-26T00:01:32 IST" name="verifyEndToEndUserAction" finished-at="2025-12-26T00:01:46 IST" duration-ms="14098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEndToEndUserAction -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.EndToEndUserActionTest@4e3958e7]" started-at="2025-12-26T00:01:46 IST" name="configAC" finished-at="2025-12-26T00:01:46 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.EndToEndUserActionTest -->
+      <class name="frameworkproject.VerifyLogoutTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:frameworkproject.VerifyLogoutTest@77f80c04]" started-at="2025-12-26T00:01:46 IST" name="configBC" finished-at="2025-12-26T00:01:47 IST" duration-ms="918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:frameworkproject.VerifyLogoutTest@77f80c04]" started-at="2025-12-26T00:01:47 IST" name="configBM" finished-at="2025-12-26T00:01:50 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyLogouttest()[pri:0, instance:frameworkproject.VerifyLogoutTest@77f80c04]" started-at="2025-12-26T00:01:50 IST" name="verifyLogouttest" finished-at="2025-12-26T00:01:56 IST" duration-ms="6793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogouttest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:frameworkproject.VerifyLogoutTest@77f80c04]" started-at="2025-12-26T00:01:56 IST" name="configAC" finished-at="2025-12-26T00:01:57 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- frameworkproject.VerifyLogoutTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
